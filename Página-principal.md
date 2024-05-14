@@ -4,4 +4,8 @@
 ### Abaixo segue o link para a visualização do protótipo do projeto:
 ## //link
 
+
+***
+
+### Logo abaixo segue a legenda/descrição dos widgets apresentados no projeto, os mesmos contidos no protótipo do link:
  
