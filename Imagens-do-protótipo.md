@@ -8,7 +8,7 @@ Tela inicial do projeto , com o botão de mudar de idioma pressionado:
 ![image](https://github.com/LucasHor4/SurfSP/assets/150953092/5411be58-19d2-4f15-8124-c7a5a79b0ee9)
 
 
-Tela dos tipos de ondas:
+Tela dos tipos de ondas, o simbolo de casa faz voltar para a tela principal:
 
 ![image](https://github.com/LucasHor4/SurfSP/assets/150953092/67d75f0d-8f45-4bd6-a200-ea1d543fc25c)
 
