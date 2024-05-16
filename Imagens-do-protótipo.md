@@ -38,6 +38,7 @@ Tela das praias, com as praias de guarujá e bertioga abertos com descrição de
 ![image](https://github.com/LucasHor4/SurfSP/assets/150953092/4ad08148-2805-4d20-8743-7c41aa43d521)
 
 
+Para ver a descrição dos widgets , confira essa pagina da nossa wiki:
 
 
 
