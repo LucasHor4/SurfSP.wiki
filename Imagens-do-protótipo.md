@@ -1,7 +1,7 @@
 ### Tela inicial do projeto, ela contém botões que redirecionam para as telas de ondas e praias, além de ter um modificador de idiomas:
-`<style margin: auto;>`
-![image](https://github.com/LucasHor4/SurfSP/assets/150953092/3a2c3919-e89f-4656-928a-b3e448a8bdc2)<style margin: auto;>
-`</style>`
+
+![image](https://github.com/LucasHor4/SurfSP/assets/150953092/3a2c3919-e89f-4656-928a-b3e448a8bdc2)
+
 
 ### Tela inicial do projeto , com o botão de mudar de idioma pressionado:
 
@@ -40,6 +40,5 @@
 
 ### Para ver a descrição dos widgets , confira essa pagina da nossa wiki:
 https://github.com/LucasHor4/SurfSP/wiki/Descri%C3%A7%C3%A3o-dos-widgets
-
 
 
